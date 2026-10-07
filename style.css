@@ -6,12 +6,14 @@ body {
   margin: 0;
   height: 100vh;
 }
+
 .earth {
   perspective: 400vmin;
   transform-style: preserve-3d;
   width: 420px;
   height: 420px;
 }
+
 .earth::before {
   content: "";
   position: absolute;
@@ -26,6 +28,7 @@ body {
   border-radius: 50%;
   animation: rotate 24s infinite linear;
 }
+
 @keyframes rotate {
   0% {
     background-position: 0px 0px;
