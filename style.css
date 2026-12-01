@@ -29,6 +29,52 @@ body {
   animation: rotate 24s infinite linear;
 }
 
+
+/* Earth Copyright Footer */
+.earth-footer {
+  position: fixed;
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  padding: 0 16px;
+  box-sizing: border-box;
+  text-align: center;
+  z-index: 10;
+}
+
+.earth-footer p {
+  margin: 0;
+  color: #929bb8;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.7;
+  letter-spacing: 0.3px;
+}
+
+.earth-footer a {
+  color: #e7cb7b;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.earth-footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .earth-footer {
+    bottom: 12px;
+    padding: 0 10px;
+  }
+
+  .earth-footer p {
+    font-size: 10px;
+  }
+}
+
+
 @keyframes rotate {
   0% {
     background-position: 0px 0px;
